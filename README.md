@@ -31,13 +31,26 @@
 
 ## 🛠️ Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,express,react,nextjs,astro,vite,tailwind&perline=10" alt="TypeScript, JavaScript, Node.js, NestJS, Express, React, Next.js, Astro, Vite, Tailwind" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prisma,gcp,docker,githubactions,linux,git,github&perline=10" alt="PostgreSQL, MySQL, Redis, Prisma, Google Cloud, Docker, GitHub Actions, Linux, Git, GitHub" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=jest,vitest,python,java,cs,c,unity&perline=10" alt="Jest, Vitest, Python, Java, C#, C, Unity" />
-</p>
+<h4>💻 Lenguajes</h4>
+<p><img src="https://skillicons.dev/icons?i=ts,js,python,java,cs,c" alt="TypeScript, JavaScript, Python, Java, C#, C" /></p>
+
+<h4>⚙️ Backend</h4>
+<p><img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,prisma" alt="NestJS, Node.js, Express, Prisma" /></p>
+
+<h4>🎨 Frontend</h4>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind" alt="React, Next.js, Astro, Vite, Tailwind" /></p>
+
+<h4>🗄️ Bases de datos</h4>
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="PostgreSQL, MySQL, Redis" /></p>
+
+<h4>☁️ Nube y DevOps</h4>
+<p><img src="https://skillicons.dev/icons?i=gcp,docker,githubactions,linux" alt="Google Cloud, Docker, GitHub Actions, Linux" /></p>
+
+<h4>🧪 Testing</h4>
+<p><img src="https://skillicons.dev/icons?i=jest,vitest" alt="Jest, Vitest" /></p>
+
+<h4>🧰 Herramientas</h4>
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,unity" alt="Git, GitHub, VS Code, Unity" /></p>
 
 ## ⚙️ Cómo se trabaja
 
