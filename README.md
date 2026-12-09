@@ -34,35 +34,6 @@ Soy una persona **apasionada por la tecnología** y por crear soluciones que ten
 
 ---
 
-## 🚀 En qué he trabajado
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 Romulox</h3>
-      CRM con IA que reúne <b>WhatsApp, Instagram, Facebook y Gmail</b> en una sola bandeja, conectado a <b>Meta Ads</b> para medir el costo por prospecto y por venta.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nestjs,react,postgres,redis,gcp&perline=5" alt="NestJS, React, PostgreSQL, Redis, Google Cloud" height="36" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 Pegaly</h3>
-      Bolsa de empleos geolocalizada para que cada persona encuentre <b>un trabajo acorde a sus necesidades</b>, con chat en tiempo real y reseñas entre usuarios.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nestjs,nextjs,postgres,prisma,gcp&perline=5" alt="NestJS, Next.js, PostgreSQL, Prisma, Google Cloud" height="36" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🎓 Cavalieri</h3>
-      Sitio institucional y <b>portal de capacitación</b>: el personal aprende en línea con videos y evaluaciones, y la empresa sabe quién completó cada curso.
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nestjs,nextjs,postgres,prisma,docker&perline=5" alt="NestJS, Next.js, PostgreSQL, Prisma, Docker" height="36" />
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🛠️ Stack
 
 <p align="center">
