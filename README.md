@@ -10,16 +10,6 @@
 
 ---
 
-## 🎯 Problemas y soluciones
-
-| El problema | La solución | Lo que gana el negocio |
-| --- | --- | --- |
-| 💬 Clientes que escriben y nadie les responde | **Agentes de IA** que atienden por WhatsApp al instante | Ninguna consulta se pierde, a cualquier hora |
-| 📥 Conversaciones repartidas en varias apps | **Un solo CRM** para WhatsApp, Instagram, Facebook y Gmail | El equipo responde más rápido desde un solo lugar |
-| 📈 Publicidad que no se sabe si funciona | **Integración con Meta Ads** | Saber cuánto cuesta cada prospecto y cada venta |
-| 🎓 Capacitaciones difíciles de coordinar | **Portales de formación en línea** | El personal aprende a su ritmo y se sabe quién completó cada curso |
-| 🔐 Datos expuestos a ataques | **Auditorías frente al OWASP Top 10** con ZAP y Strix | Software más seguro antes de salir a producción |
-
 <p>
 💼 Jefe de Proyectos y Full Stack · <b>Lifty</b><br/>
 🚀 Cofundador · <b>Romulox</b><br/>
