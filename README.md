@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SebaDyKing/SebaDyKing/main/assets/builder.svg?v=3" width="600" alt="Software Engineer · Full Stack Developer · Passionate about tech · Always learning" />
+  <img src="https://raw.githubusercontent.com/SebaDyKing/SebaDyKing/main/assets/builder.svg?v=4" width="600" alt="Software Engineer · Full Stack Developer · Passionate about tech · Always learning" />
 </p>
 
 ---
