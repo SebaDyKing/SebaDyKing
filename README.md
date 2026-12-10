@@ -1,7 +1,7 @@
 <!-- Perfil de GitHub de SebaDyKing -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a33,100:1f3c74&height=190&section=header&text=Sebasti%C3%A1n%20Fern%C3%A1ndez&fontColor=ffffff&fontSize=44&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20CTO%20%C2%B7%20Cofundador&descAlignY=58&descSize=18" alt="Sebastián Fernández, Full Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1a33,100:1f3c74&height=190&section=header&text=Sebasti%C3%A1n%20Fern%C3%A1ndez&fontColor=ffffff&fontSize=44&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20CTO%20%40%20Pegaly%20%C2%B7%20Co-founder%20%40%20Romulox&descAlignY=58&descSize=18" alt="Sebastián Fernández, Full Stack Developer, CTO @ Pegaly, Co-founder @ Romulox" width="100%" />
 </p>
 
 <p align="center">
