@@ -58,7 +58,6 @@
 ## 📊 Actividad
 
 <p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/SebaDyKing/SebaDyKing/main/assets/stats.svg" alt="Estadísticas de GitHub" />
   <img height="170" src="https://streak-stats.demolab.com?user=SebaDyKing&theme=tokyonight&hide_border=true&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF" alt="Racha de contribuciones" />
 </p>
 
