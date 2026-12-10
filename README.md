@@ -10,12 +10,18 @@
 
 ---
 
-<p>
-💼 Jefe de Proyectos y Full Stack · <b>Lifty</b><br/>
-🚀 Cofundador · <b>Romulox</b><br/>
-🧭 CTO · <b>Pegaly</b><br/>
-🎓 Ingeniería Civil Informática · <b>Universidad del Bío-Bío</b>
-</p>
+## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30"> Sobre mí
+
+<img align="right" width="300" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" alt="Personaje programando en su computador" />
+
+- 💼 **Jefe de Proyectos y Full Stack en Lifty**: proyectos de punta a punta, desde la primera reunión con el cliente hasta producción.
+- 🚀 **Cofundador de Romulox**: un CRM con IA que reúne WhatsApp, Instagram, Facebook y Gmail en una sola bandeja.
+- 🧭 **CTO de Pegaly**: empleos cercanos y acordes a lo que cada persona necesita.
+- 🤖 **Agentes de IA** que atienden clientes al instante, a cualquier hora.
+- 🔐 **DevSecOps** con OWASP Top 10, ZAP y Strix.
+- 🎓 **Ingeniería Civil Informática** en la Universidad del Bío-Bío.
+
+<br clear="right"/>
 
 ---
 
